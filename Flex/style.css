@@ -1,0 +1,77 @@
+/* Smooth scrolling */
+
+body {
+    scroll-behavior:smooth;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden; /* Only middle content scrolls */
+}
+
+/* Main layout container */
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT FIXED NAVIGATION BAR */
+.side-menu {
+    width: 180px;
+    background: #d01818;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding-left: 25px;
+}
+
+.side-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* SCROLLABLE CONTENT AREA */
+.content {
+    margin-left: 180px;
+    height: 100vh;
+    overflow-y: auto; /* This area scrolls */
+    scroll-behavior: smooth;
+}
+
+/* GENERAL SECTION STYLE */
+section {
+    height: 100vh;
+    width:100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* DIFFERENT COLORS, SAME DIAGONAL GRADIENT SHAPE */
+#section1 {
+    background: linear-gradient(to bottom right, #FFD600 60%, #F3F3F3 40%);
+}
+
+#section2 {
+    background: linear-gradient(to bottom right, #00B8FF 60%, #F3F3F3 40%);
+}
+
+#section3 {
+    background: linear-gradient(to bottom right, #4CD964 60%, #F3F3F3 40%);
+}
+
+#section4 {
+    background: linear-gradient(to bottom right, #FF3B30 60%, #F3F3F3 40%);
+}
+
+#section5 {
+    background: linear-gradient(to bottom right, #AF52DE 60%, #F3F3F3 40%);
+}
